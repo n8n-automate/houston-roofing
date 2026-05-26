@@ -1,0 +1,71 @@
+﻿@import "tailwindcss";
+
+:root {
+  --navy: #2c3e50;
+  --navy-dark: #1d2b3a;
+  --orange: #e8651b;
+  --orange-dark: #c55415;
+  --light: #f8f9fa;
+  --dark: #1d2b3a;
+  --text: #1c1c1c;
+  --text-secondary: #8b95a5;
+  --success: #2d7d46;
+}
+
+@theme inline {
+  --color-navy: #2c3e50;
+  --color-navy-dark: #1d2b3a;
+  --color-orange: #e8651b;
+  --color-orange-dark: #c55415;
+  --color-steel: #8b95a5;
+  --color-light: #f8f9fa;
+  --color-dark: #1d2b3a;
+  --color-success: #2d7d46;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1c1c1c;
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes mesh-drift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.section-divider {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #e8651b, #c55415);
+  border-radius: 2px;
+}

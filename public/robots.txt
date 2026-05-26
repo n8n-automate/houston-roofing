@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://houstoncommercialroofingconstruction.com
+
+# Sitemaps
+Sitemap: https://houstoncommercialroofingconstruction.com/sitemap.xml
