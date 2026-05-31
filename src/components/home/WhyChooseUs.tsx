@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { motion } from "framer-motion";
 import { ShieldCheck, Clock, Award, Zap, Building, Users } from "lucide-react";
@@ -8,8 +8,8 @@ const REASONS = [
     icon: Award,
     number: "01",
     title: "Manufacturer-Authorized Warranties",
-    highlight: "15–20 Year NDL",
-    desc: "Authorization from Genflex, CertainTeed, Carlisle, and Johns Manville enables No-Dollar-Limit warranties — coverage most local competitors simply cannot offer.",
+    highlight: "15�20 Year NDL",
+    desc: "Authorization from GAF, CertainTeed, Carlisle, and Johns Manville enables No-Dollar-Limit warranties � coverage most local competitors simply cannot offer.",
   },
   {
     icon: Clock,
@@ -22,7 +22,7 @@ const REASONS = [
     icon: ShieldCheck,
     number: "03",
     title: "Energy Star Certified",
-    highlight: "40–60°F Cooler Roof",
+    highlight: "40�60�F Cooler Roof",
     desc: "Our reflective coating and TPO systems slash rooftop temperatures, cutting HVAC loads and lowering monthly energy costs for the entire life of the roof.",
   },
   {
@@ -30,14 +30,14 @@ const REASONS = [
     number: "04",
     title: "24 / 7 Emergency Response",
     highlight: "On Every Truck",
-    desc: "Storm damage doesn't wait for business hours. Our emergency line is live around the clock — tarping and temporary waterproofing ready on every truck, always.",
+    desc: "Storm damage doesn't wait for business hours. Our emergency line is live around the clock � tarping and temporary waterproofing ready on every truck, always.",
   },
   {
     icon: Building,
     number: "05",
     title: "Two Houston Locations",
     highlight: "Full Metro Coverage",
-    desc: "Heights and SW Houston bases let us reach you fast. From The Woodlands to Pearland, Baytown to Katy — same-day response across the entire metro.",
+    desc: "Heights and SW Houston bases let us reach you fast. From The Woodlands to Pearland, Baytown to Katy � same-day response across the entire metro.",
   },
   {
     icon: Users,
@@ -85,7 +85,7 @@ export default function WhyChooseUs() {
       />
 
       <div className="relative max-w-6xl mx-auto">
-        {/* ── Section header ── */}
+        {/* -- Section header -- */}
         <motion.div
           initial={{ opacity: 0, y: 22 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -103,13 +103,13 @@ export default function WhyChooseUs() {
               <span className="text-[#c9952a]">Competitors Can&apos;t Match</span>
             </h2>
             <p className="text-gray-400 max-w-xs md:text-right text-sm leading-relaxed">
-              We don&apos;t compete on price — we compete on the things that matter
+              We don&apos;t compete on price � we compete on the things that matter
               when you&apos;re approving a five- or six-figure roofing contract.
             </p>
           </div>
         </motion.div>
 
-        {/* ── Card mosaic grid ── */}
+        {/* -- Card mosaic grid -- */}
         <motion.div
           variants={container}
           initial="hidden"
@@ -125,7 +125,7 @@ export default function WhyChooseUs() {
                 variants={cardVariant}
                 className="relative bg-[#0f0f0f] p-7 group hover:bg-[#1a1a1a] transition-colors duration-300 overflow-hidden"
               >
-                {/* Hover accent bar — sweeps in from left */}
+                {/* Hover accent bar � sweeps in from left */}
                 <div className="absolute top-0 left-0 h-0.5 w-0 group-hover:w-full bg-[#c9952a] transition-all duration-500 ease-out" />
 
                 {/* Big watermark number */}
@@ -160,7 +160,7 @@ export default function WhyChooseUs() {
           })}
         </motion.div>
 
-        {/* ── Bottom trust strip ── */}
+        {/* -- Bottom trust strip -- */}
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -169,7 +169,7 @@ export default function WhyChooseUs() {
           className="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs text-gray-500 font-medium uppercase tracking-widest"
         >
           {[
-            "Licensed & Insured — Texas",
+            "Licensed & Insured � Texas",
             "COI Available on Request",
             "4 Manufacturer Authorizations",
             "Energy Star Partner",

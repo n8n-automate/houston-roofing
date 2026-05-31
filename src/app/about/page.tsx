@@ -1,4 +1,4 @@
-ï»¿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Shield, Award, MapPin, Clock, CheckCircle } from "lucide-react";
 import CTASection from "@/components/shared/CTASection";
 import ScrollReveal from "@/components/shared/ScrollReveal";
@@ -7,7 +7,7 @@ import { BUSINESS } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "About Us | Licensed Houston Commercial Roofing Contractor",
   description:
-    "About Houston Commercial Roofing and Coatings â€” 20+ years, owner-operated, manufacturer-authorized by Genflex, CertainTeed, Carlisle, and Johns Manville. Two Houston locations.",
+    "About Houston Commercial Roofing and Coatings — 20+ years, owner-operated, manufacturer-authorized by GAF, CertainTeed, Carlisle, and Johns Manville. Two Houston locations.",
   alternates: { canonical: "/about" },
 };
 
@@ -17,7 +17,7 @@ export default function AboutPage() {
       <section className="bg-[#0b1823] text-white py-10 px-4">
         <div className="max-w-6xl mx-auto">
           <nav className="text-sm text-gray-400 mb-4">
-            <span>Home</span> <span className="mx-2">â€º</span> <span className="text-gray-200">About</span>
+            <span>Home</span> <span className="mx-2">›</span> <span className="text-gray-200">About</span>
           </nav>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">About Houston Commercial Roofing and Coatings</h1>
           <p className="text-xl text-gray-300 max-w-2xl">
@@ -34,22 +34,22 @@ export default function AboutPage() {
             <div className="space-y-4 text-gray-700 leading-relaxed">
               <p>
                 Houston Commercial Roofing and Coatings was founded in 2004 with a single focus: to provide Greater Houston&apos;s
-                commercial property owners with roofing systems they can actually rely on â€” backed by manufacturer warranties
+                commercial property owners with roofing systems they can actually rely on — backed by manufacturer warranties
                 that mean something.
               </p>
               <p>
                 We are an owner-operated, family business. That means every job carries the owner&apos;s name, not just a franchise
-                guarantee. It means we&apos;re available when something goes wrong â€” and we have the institutional knowledge of Houston&apos;s
+                guarantee. It means we&apos;re available when something goes wrong — and we have the institutional knowledge of Houston&apos;s
                 weather patterns, building stock, and roofing conditions that only two decades in one market can provide.
               </p>
               <p>
-                Our authorization from Genflex, CertainTeed, Carlisle, and Johns Manville is the result of years of consistent
+                Our authorization from GAF, CertainTeed, Carlisle, and Johns Manville is the result of years of consistent
                 installation quality and factory-trained crews. Most local commercial roofing companies cannot obtain or maintain
-                authorization from even one Tier-1 manufacturer. We hold four â€” enabling us to offer extended NDL (No Dollar Limit)
+                authorization from even one Tier-1 manufacturer. We hold four — enabling us to offer extended NDL (No Dollar Limit)
                 system warranties that non-authorized contractors simply cannot match.
               </p>
               <p>
-                Our values are simple: integrity, loyalty, and pride in the work. We&apos;re not the cheapest option in Houston â€” and
+                Our values are simple: integrity, loyalty, and pride in the work. We&apos;re not the cheapest option in Houston — and
                 we&apos;re not trying to be. We&apos;re the right option for commercial property owners who need a roof that performs,
                 a warranty that&apos;s worth the paper it&apos;s on, and a contractor who answers the phone.
               </p>
@@ -92,7 +92,7 @@ export default function AboutPage() {
                 ))}
               </div>
               <p className="text-sm text-gray-400 mt-4">
-                Authorization enables NDL warranties of 15â€“20 years â€” coverage non-authorized contractors cannot offer.
+                Authorization enables NDL warranties of 15–20 years — coverage non-authorized contractors cannot offer.
               </p>
             </div>
 

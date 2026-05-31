@@ -42,6 +42,9 @@ export const BUSINESS = {
 
   social: {
     facebook: "https://www.facebook.com/houstoncommercialroofing",
+    instagram: "https://www.instagram.com/houstoncommercialroofing",
+    linkedin: "https://www.linkedin.com/company/houston-commercial-roofing",
+    youtube: "https://www.youtube.com/@houstoncommercialroofing",
   },
 
   certifications: [
@@ -53,8 +56,8 @@ export const BUSINESS = {
 
   manufacturers: [
     {
-      name: "Genflex",
-      description: "Authorized installer for Genflex TPO and EPDM roofing systems",
+      name: "GAF",
+      description: "Authorized installer for GAF commercial roofing and TPO membrane systems",
     },
     {
       name: "CertainTeed",

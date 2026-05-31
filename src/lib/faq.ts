@@ -9,7 +9,7 @@ export const FAQ_ITEMS: FAQItem[] = [
     category: "Services",
     question: "What types of commercial roofing systems do you install?",
     answer:
-      "We install TPO, EPDM, modified bitumen, built-up roofing (BUR/hot tar), metal roofing, and roof coatings (silicone, elastomeric, acrylic). We are authorized by Genflex, CertainTeed, Carlisle, and Johns Manville — four of the most respected names in commercial roofing — which allows us to install systems with extended manufacturer warranties.",
+      "We install TPO, EPDM, modified bitumen, built-up roofing (BUR/hot tar), metal roofing, and roof coatings (silicone, elastomeric, acrylic). We are authorized by GAF, CertainTeed, Carlisle, and Johns Manville — four of the most respected names in commercial roofing — which allows us to install systems with extended manufacturer warranties.",
   },
   {
     category: "Services",
@@ -39,7 +39,7 @@ export const FAQ_ITEMS: FAQItem[] = [
     category: "Credentials",
     question: "What does manufacturer-authorized installer status mean for me as a building owner?",
     answer:
-      "Most local commercial roofing contractors cannot obtain Tier-1 manufacturer authorization — it requires demonstrated installation quality, trained crews, and ongoing compliance with manufacturer standards. Authorization from Genflex, CertainTeed, Carlisle, and Johns Manville means we can install systems that carry NDL (No Dollar Limit) manufacturer warranties of 15–20 years. Non-authorized contractors can only offer their own workmanship warranties, which are worth as much as the contractor's business longevity.",
+      "Most local commercial roofing contractors cannot obtain Tier-1 manufacturer authorization — it requires demonstrated installation quality, trained crews, and ongoing compliance with manufacturer standards. Authorization from GAF, CertainTeed, Carlisle, and Johns Manville means we can install systems that carry NDL (No Dollar Limit) manufacturer warranties of 15–20 years. Non-authorized contractors can only offer their own workmanship warranties, which are worth as much as the contractor's business longevity.",
   },
   {
     category: "Credentials",

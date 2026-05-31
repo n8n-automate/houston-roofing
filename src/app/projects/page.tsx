@@ -1,4 +1,4 @@
-ï»¿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import CTASection from "@/components/shared/CTASection";
 import ScrollReveal from "@/components/shared/ScrollReveal";
 import { Building2, MapPin, Layers, CheckCircle } from "lucide-react";
@@ -6,7 +6,7 @@ import { Building2, MapPin, Layers, CheckCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Commercial Roofing Projects Houston TX | Case Studies",
   description:
-    "Houston commercial roofing case studies â€” warehouses, office buildings, retail, and industrial facilities across Greater Houston. Before & after details.",
+    "Houston commercial roofing case studies — warehouses, office buildings, retail, and industrial facilities across Greater Houston. Before & after details.",
   alternates: { canonical: "/projects" },
 };
 
@@ -14,10 +14,10 @@ const PROJECTS = [
   {
     type: "Distribution Warehouse",
     city: "Pasadena, TX",
-    system: "TPO â€” 60 mil",
+    system: "TPO — 60 mil",
     size: "42,000 sq ft",
     challenge: "Recurring membrane failures from improper original installation creating active leaks across 8 locations.",
-    solution: "Full tear-off, deck inspection and repair, new Genflex TPO installation with heat-welded seams.",
+    solution: "Full tear-off, deck inspection and repair, new GAF TPO installation with heat-welded seams.",
     result: "Zero leak reports in 24 months post-installation. 15-year NDL manufacturer warranty issued.",
   },
   {
@@ -25,7 +25,7 @@ const PROJECTS = [
     city: "Sugar Land, TX",
     system: "Silicone Roof Coating",
     size: "18,000 sq ft",
-    challenge: "Aging modified bitumen system with surface deterioration â€” replacement cost was the original ask.",
+    challenge: "Aging modified bitumen system with surface deterioration — replacement cost was the original ask.",
     solution: "Core cuts confirmed sound deck. Silicone coating system restored waterproofing and added reflective surface.",
     result: "Saved client $85,000 vs. full replacement. Energy Star certified. 10-year extended life projection.",
   },
@@ -45,12 +45,12 @@ const PROJECTS = [
     size: "78,000 sq ft",
     challenge: "Legacy BUR system with multiple blister formations and deteriorated flood coat on a high-traffic production roof.",
     solution: "Blister repair, delamination removal, reinforced flood coat with granule surfacing. Phased installation across four weekends.",
-    result: "Full production continuity maintained. Roof re-inspected at 18 months â€” no new failures.",
+    result: "Full production continuity maintained. Roof re-inspected at 18 months — no new failures.",
   },
   {
     type: "Medical Office Building",
     city: "The Woodlands, TX",
-    system: "TPO â€” 80 mil",
+    system: "TPO — 80 mil",
     size: "9,200 sq ft",
     challenge: "Flashing failures at HVAC curb penetrations causing water intrusion near electrical equipment.",
     solution: "All-penetration flashing replacement with stainless termination bars, new Carlisle TPO field membrane.",
@@ -73,7 +73,7 @@ export default function ProjectsPage() {
       <section className="bg-[#0b1823] text-white py-10 px-4">
         <div className="max-w-6xl mx-auto">
           <nav className="text-sm text-gray-400 mb-4">
-            <span>Home</span> <span className="mx-2">â€º</span> <span className="text-gray-200">Projects</span>
+            <span>Home</span> <span className="mx-2">›</span> <span className="text-gray-200">Projects</span>
           </nav>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
             Commercial Roofing Projects Across Greater Houston
@@ -107,7 +107,7 @@ export default function ProjectsPage() {
                     <div className="flex items-center gap-2 text-sm text-gray-500 mb-4">
                       <Layers className="w-4 h-4 text-[#c9952a]" />
                       <span><strong className="text-gray-700">System:</strong> {project.system}</span>
-                      <span className="text-gray-300">Â·</span>
+                      <span className="text-gray-300">·</span>
                       <span>{project.size}</span>
                     </div>
 

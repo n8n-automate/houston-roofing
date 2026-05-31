@@ -1,8 +1,8 @@
-﻿import ScrollReveal from "@/components/shared/ScrollReveal";
+import ScrollReveal from "@/components/shared/ScrollReveal";
 import { BUSINESS } from "@/lib/constants";
 
 const BRAND_COLORS: Record<string, { bg: string; icon: string; label: string }> = {
-  Genflex:       { bg: "#CC2127", icon: "#fff", label: "G" },
+  GAF:       { bg: "#006B35", icon: "#fff", label: "GAF" },
   CertainTeed:   { bg: "#005B99", icon: "#fff", label: "CT" },
   Carlisle:      { bg: "#003087", icon: "#fff", label: "C" },
   "Johns Manville": { bg: "#AE1C2A", icon: "#fff", label: "JM" },
@@ -24,7 +24,7 @@ export default function ManufacturerLogos() {
             <p className="text-gray-700 leading-relaxed">
               <strong className="text-[#0b1823]">Most local competitors cannot obtain Tier-1 manufacturer authorization.</strong>{" "}
               It requires demonstrated installation quality, factory-trained crews, and ongoing compliance with manufacturer standards.
-              Our authorization from four industry leaders enables NDL (No Dollar Limit) system warranties of 15–20 years — protection
+              Our authorization from four industry leaders enables NDL (No Dollar Limit) system warranties of 15�20 years � protection
               that non-authorized contractors simply cannot offer their clients.
             </p>
           </div>

@@ -15,7 +15,7 @@ import { FAQ_ITEMS } from "@/lib/faq";
 export const metadata: Metadata = {
   title: "Commercial Roofing Houston TX | Repairs, TPO & Coatings",
   description:
-    "Houston's manufacturer-authorized commercial roofing specialists. 20+ years, two Houston locations, Genflex/CertainTeed/Carlisle/Johns Manville authorized. Emergency 24/7. Free estimate.",
+    "Houston's manufacturer-authorized commercial roofing specialists. 20+ years, two Houston locations, GAF/CertainTeed/Carlisle/Johns Manville authorized. Emergency 24/7. Free estimate.",
   alternates: { canonical: "/" },
 };
 

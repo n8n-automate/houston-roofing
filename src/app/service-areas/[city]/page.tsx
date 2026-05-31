@@ -72,7 +72,7 @@ export default async function CityPage({ params }: Props) {
               </h2>
               <p className="text-gray-700 leading-relaxed mb-6">{city.context}</p>
               <p className="text-gray-700 leading-relaxed mb-6">
-                Houston Commercial Roofing and Coatings brings manufacturer authorization from Genflex, CertainTeed, Carlisle, and Johns Manville
+                Houston Commercial Roofing and Coatings brings manufacturer authorization from GAF, CertainTeed, Carlisle, and Johns Manville
                 to every {city.name} project — enabling extended NDL system warranties unavailable from non-authorized contractors. Our two Houston
                 locations provide efficient coverage across the metro, with fast response times for both scheduled and emergency roofing needs.
               </p>

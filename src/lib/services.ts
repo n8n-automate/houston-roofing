@@ -80,13 +80,13 @@ After stabilizing the roof, we provide a written damage assessment and repair sc
 
 In Houston's climate, TPO's white membrane surface is especially valuable. By reflecting solar radiation rather than absorbing it, a properly installed TPO roof reduces rooftop temperatures by 40–60°F compared to dark-surface systems. That directly reduces HVAC load, lowering energy costs for the life of the roof.
 
-Houston Commercial Roofing and Coatings is authorized by Genflex and Carlisle for TPO installation — two of the most respected names in single-ply roofing. Our authorization enables us to offer extended manufacturer warranties, including 15- and 20-year NDL (No Dollar Limit) warranties that cover both material and labor.
+Houston Commercial Roofing and Coatings is authorized by GAF and Carlisle for TPO installation — two of the most respected names in single-ply roofing. Our authorization enables us to offer extended manufacturer warranties, including 15- and 20-year NDL (No Dollar Limit) warranties that cover both material and labor.
 
 TPO is suitable for: office buildings, retail centers, distribution warehouses, schools, churches, medical facilities, and any commercial structure with a flat or low-slope roof.`,
     icon: "Layers",
     keywords: ["TPO roofing Houston", "TPO flat roof Houston TX", "commercial TPO installation Houston"],
     features: [
-      "Genflex and Carlisle authorized TPO installation",
+      "GAF and Carlisle authorized TPO installation",
       "Heat-welded seams — stronger than adhesive alternatives",
       "Energy Star reflective membrane surface",
       "Available in 45, 60, and 80 mil thicknesses",
@@ -205,7 +205,7 @@ Common commercial roof repairs we perform: membrane punctures and tears, flashin
 
 Houston Commercial Roofing and Coatings manages full commercial roof replacement projects from initial assessment through final inspection. Our process: thorough existing-system assessment, core cuts to verify deck condition, written scope with system options and pricing, scheduled installation that minimizes business disruption, and final documentation package including manufacturer warranty registration.
 
-We replace all commercial roofing system types and install Genflex, CertainTeed, Carlisle, and Johns Manville systems — manufacturer authorizations that enable extended NDL warranties unavailable through non-authorized contractors.`,
+We replace all commercial roofing system types and install GAF, CertainTeed, Carlisle, and Johns Manville systems — manufacturer authorizations that enable extended NDL warranties unavailable through non-authorized contractors.`,
     icon: "RefreshCw",
     keywords: ["commercial roof replacement Houston", "commercial reroof Houston TX", "commercial roof replacement contractor Houston"],
     features: [
@@ -386,7 +386,7 @@ For property managers overseeing multiple buildings, we offer portfolio pricing.
     description: "Large-scale roofing for warehouses, manufacturing plants, distribution centers, and industrial facilities across Greater Houston.",
     longDescription: `Industrial roofing projects — warehouses, manufacturing plants, distribution centers, cold storage facilities, and industrial campuses — present unique challenges that require a contractor with the crew size, equipment, and project management experience to handle large-scale commercial work safely and efficiently.
 
-Houston Commercial Roofing and Coatings has 20+ years of experience on industrial roofing projects across Greater Houston's industrial corridors — from the Port of Houston area to the Energy Corridor, from Sugar Land to Baytown. Our manufacturer authorization from Genflex, CertainTeed, Carlisle, and Johns Manville enables us to install systems with the extended NDL warranties that industrial property owners and their insurers expect.
+Houston Commercial Roofing and Coatings has 20+ years of experience on industrial roofing projects across Greater Houston's industrial corridors — from the Port of Houston area to the Energy Corridor, from Sugar Land to Baytown. Our manufacturer authorization from GAF, CertainTeed, Carlisle, and Johns Manville enables us to install systems with the extended NDL warranties that industrial property owners and their insurers expect.
 
 We handle industrial facilities from 10,000 sq ft to 500,000+ sq ft. Our project management approach includes pre-construction planning to minimize production disruption, safety planning for occupied facilities, phased installation scheduling, and complete documentation for property records and insurance.`,
     icon: "Factory",
