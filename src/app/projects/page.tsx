@@ -70,7 +70,7 @@ const PROJECTS = [
 export default function ProjectsPage() {
   return (
     <>
-      <section className="bg-[#2c3e50] text-white py-10 px-4">
+      <section className="bg-[#0b1823] text-white py-10 px-4">
         <div className="max-w-6xl mx-auto">
           <nav className="text-sm text-gray-400 mb-4">
             <span>Home</span> <span className="mx-2">›</span> <span className="text-gray-200">Projects</span>
@@ -84,15 +84,15 @@ export default function ProjectsPage() {
         </div>
       </section>
 
-      <section className="py-10 px-4 bg-[#f8f9fa]">
+      <section className="py-10 px-4 bg-[#f5f3ee]">
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {PROJECTS.map((project, i) => (
               <ScrollReveal key={i} delay={i * 0.08}>
                 <div className="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-shadow h-full">
                   {/* Header */}
-                  <div className="bg-[#2c3e50] p-5">
-                    <div className="flex items-center gap-2 text-[#e8651b] text-sm font-semibold mb-1">
+                  <div className="bg-[#0b1823] p-5">
+                    <div className="flex items-center gap-2 text-[#c9952a] text-sm font-semibold mb-1">
                       <Building2 className="w-4 h-4" />
                       {project.type}
                     </div>
@@ -105,7 +105,7 @@ export default function ProjectsPage() {
                   {/* Details */}
                   <div className="p-5">
                     <div className="flex items-center gap-2 text-sm text-gray-500 mb-4">
-                      <Layers className="w-4 h-4 text-[#e8651b]" />
+                      <Layers className="w-4 h-4 text-[#c9952a]" />
                       <span><strong className="text-gray-700">System:</strong> {project.system}</span>
                       <span className="text-gray-300">·</span>
                       <span>{project.size}</span>

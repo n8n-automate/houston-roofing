@@ -166,7 +166,7 @@ export default async function ResourcePage({ params }: Props) {
             {resource.sections.map((section, i) => (
               <ScrollReveal key={i} delay={i * 0.08}>
                 <div>
-                  <h2 className="text-2xl font-bold text-[#2c3e50] mb-4">{section.heading}</h2>
+                  <h2 className="text-2xl font-bold text-[#0b1823] mb-4">{section.heading}</h2>
                   {section.body.split("\n\n").map((para, j) => (
                     <p key={j} className="text-gray-700 leading-relaxed mb-4">{para}</p>
                   ))}
@@ -177,7 +177,7 @@ export default async function ResourcePage({ params }: Props) {
           </div>
 
           <div className="mt-8 pt-8 border-t border-gray-100">
-            <Link href="/resources" className="text-[#e8651b] font-semibold hover:underline">
+            <Link href="/resources" className="text-[#c9952a] font-semibold hover:underline">
               ← Back to all resources
             </Link>
           </div>

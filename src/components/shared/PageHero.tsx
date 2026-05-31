@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import Image from "next/image";
 import { ChevronRight, Phone } from "lucide-react";
 import { BUSINESS, CTA_PRIMARY } from "@/lib/constants";
@@ -26,17 +26,17 @@ export default function PageHero({ heading, subheading, crumbs = [], showCTA = t
             src={image}
             alt=""
             fill
-            className="object-cover"
+            className="object-cover brightness-110"
             priority
             sizes="100vw"
           />
           <div
             className="absolute inset-0"
-            style={{ background: "linear-gradient(to bottom, rgba(20,32,44,0.72) 0%, rgba(20,32,44,0.88) 100%)" }}
+            style={{ background: "linear-gradient(to bottom, rgba(20,32,44,0.42) 0%, rgba(20,32,44,0.68) 100%)" }}
           />
         </>
       ) : (
-        <div className="absolute inset-0 bg-[#2c3e50]" />
+        <div className="absolute inset-0 bg-[#0b1823]" />
       )}
 
       {/* Content */}
@@ -67,13 +67,13 @@ export default function PageHero({ heading, subheading, crumbs = [], showCTA = t
           <div className="flex flex-col sm:flex-row gap-4">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 bg-[#e8651b] text-white font-semibold px-6 py-3 rounded-lg hover:bg-[#c55415] transition-all duration-200 hover:scale-[1.02] w-fit"
+              className="inline-flex items-center gap-2 bg-[#c9952a] text-white font-semibold px-6 py-3 rounded-lg hover:bg-[#a87820] transition-all duration-200 hover:scale-[1.02] w-fit"
             >
               {CTA_PRIMARY}
             </Link>
             <a
               href={`tel:${BUSINESS.phones.main.raw}`}
-              className="inline-flex items-center gap-2 border-2 border-white text-white font-semibold px-6 py-3 rounded-lg hover:bg-white hover:text-[#2c3e50] transition-all duration-200 w-fit"
+              className="inline-flex items-center gap-2 border-2 border-white text-white font-semibold px-6 py-3 rounded-lg hover:bg-white hover:text-[#0b1823] transition-all duration-200 w-fit"
             >
               <Phone className="w-4 h-4" />
               {BUSINESS.phones.main.number}

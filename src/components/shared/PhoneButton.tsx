@@ -25,9 +25,9 @@ export default function PhoneButton({
     lg: "px-7 py-4 text-lg",
   };
   const variants = {
-    primary: "bg-[#e8651b] text-white hover:bg-[#c55415] shadow-md hover:shadow-lg hover:scale-[1.02]",
-    ghost: "border-2 border-[#e8651b] text-[#e8651b] hover:bg-[#e8651b] hover:text-white",
-    white: "bg-white text-[#2c3e50] hover:bg-gray-100 shadow-md",
+    primary: "bg-[#c9952a] text-white hover:bg-[#a87820] shadow-md hover:shadow-lg hover:scale-[1.02]",
+    ghost: "border-2 border-[#c9952a] text-[#c9952a] hover:bg-[#c9952a] hover:text-white",
+    white: "bg-white text-[#0b1823] hover:bg-gray-100 shadow-md",
   };
 
   return (

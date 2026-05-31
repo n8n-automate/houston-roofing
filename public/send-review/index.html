@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Send Review Link</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg:#F7F3EC; --surface:#FFFFFF; --text:#1C1917; --body:#3A3530;
+      --muted:#4D4843; --light:#9A9490; --gold:#C9952A; --gold-dk:#8A6010;
+      --gold2:#DDA83A; --border:rgba(0,0,0,.04); --border-top:rgba(201,149,42,.55);
+      --wa:#25D366; --wa-dk:#1DA851;
+    }
+    html,body { min-height:100%; font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--text); overflow-x:hidden; }
+    body::before { content:''; position:fixed; inset:0; background:radial-gradient(ellipse 70% 40% at 50% -5%,rgba(201,149,42,.09) 0%,transparent 60%); pointer-events:none; z-index:0; }
+    .page-wrap { position:relative; z-index:1; min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:2.5rem 1.25rem 4rem; }
+    .brand { display:flex; flex-direction:column; align-items:center; gap:.4rem; margin-bottom:2.5rem; animation:fadeDown .55s ease both; }
+    .brand-icon { width:44px; height:44px; opacity:.85; }
+    .brand-name { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:1.05rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold-dk); }
+    .brand-sub  { font-size:.63rem; letter-spacing:.26em; text-transform:uppercase; color:var(--light); font-weight:300; }
+    .card { background:var(--surface); border:1px solid var(--border); border-top:1px solid var(--border-top); border-radius:18px; padding:2.75rem 2.5rem; width:100%; max-width:460px; box-shadow:0 2px 4px rgba(0,0,0,.04),0 16px 48px rgba(0,0,0,.09); animation:fadeUp .6s .08s ease both; }
+    .card::before { content:''; display:block; width:2.5rem; height:1px; background:var(--gold); margin:0 auto 2rem; opacity:.5; }
+    .card-header { text-align:center; margin-bottom:2rem; }
+    .card-header h1 { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(1.55rem,5vw,1.95rem); line-height:1.2; color:var(--text); margin-bottom:.5rem; }
+    .card-header h1 span { color:var(--gold-dk); }
+    .card-header p { font-size:.88rem; font-weight:300; color:var(--muted); line-height:1.6; }
+    .form-group { margin-bottom:1.15rem; }
+    .form-group label { display:flex; align-items:center; gap:.4rem; font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin-bottom:.45rem; font-weight:400; }
+    .form-group label .opt { font-size:.65rem; letter-spacing:.06em; color:var(--light); text-transform:none; font-weight:300; }
+    .form-group input,
+    .form-group select { width:100%; background:#F8F5F0; border:1px solid rgba(0,0,0,.05); border-radius:6px; padding:.8rem 1rem; color:var(--text); font-family:'DM Sans',sans-serif; font-size:.92rem; font-weight:400; transition:border-color .2s,background .2s; outline:none; appearance:none; }
+    .form-group input::placeholder { color:#B0ABA6; }
+    .form-group input:focus,
+    .form-group select:focus { border-color:rgba(201,149,42,.5); background:#fff; }
+    .select-wrap { position:relative; }
+    .select-wrap::after { content:''; position:absolute; right:1rem; top:50%; transform:translateY(-50%); width:0; height:0; border-left:4px solid transparent; border-right:4px solid transparent; border-top:5px solid var(--muted); pointer-events:none; }
+    .select-wrap select { padding-right:2.5rem; cursor:pointer; }
+    #job-custom-wrap { margin-top:.6rem; display:none; }
+    #job-custom-wrap.visible { display:block; }
+    .link-preview { background:#F8F5F0; border:1px solid rgba(0,0,0,.05); border-left:3px solid var(--gold); border-radius:6px; padding:.75rem 1rem; margin:1.5rem 0 1.25rem; display:none; }
+    .link-preview.visible { display:block; }
+    .link-preview-label { font-size:.67rem; letter-spacing:.1em; text-transform:uppercase; color:var(--light); margin-bottom:.35rem; }
+    .link-preview-url { font-size:.8rem; color:var(--gold-dk); word-break:break-all; font-weight:400; line-height:1.5; }
+    .actions { display:flex; flex-direction:column; gap:.75rem; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:.6rem; width:100%; padding:.9rem 1.5rem; border-radius:6px; font-family:'DM Sans',sans-serif; font-size:.92rem; font-weight:500; letter-spacing:.02em; cursor:pointer; text-decoration:none; border:none; transition:background .2s,transform .15s,box-shadow .2s,opacity .2s; }
+    .btn:disabled,.btn.disabled { opacity:.35; pointer-events:none; }
+    .btn svg { width:18px; height:18px; flex-shrink:0; }
+    .btn-wa { background:var(--wa); color:#fff; box-shadow:0 2px 8px rgba(37,211,102,.25); }
+    .btn-wa:hover { background:var(--wa-dk); transform:translateY(-1px); box-shadow:0 4px 16px rgba(37,211,102,.35); }
+    .btn-copy { background:var(--gold); color:#1C1917; box-shadow:0 2px 8px rgba(201,149,42,.25); }
+    .btn-copy:hover { background:var(--gold2); transform:translateY(-1px); box-shadow:0 4px 16px rgba(201,149,42,.35); }
+    .btn-email { background:transparent; color:var(--muted); border:1px solid rgba(0,0,0,.08); }
+    .btn-email:hover { background:#F8F5F0; }
+    .copy-toast { text-align:center; font-size:.78rem; color:var(--wa-dk); letter-spacing:.04em; height:1.2em; margin-top:-.3rem; transition:opacity .3s; opacity:0; }
+    .copy-toast.show { opacity:1; }
+    .divider { display:flex; align-items:center; gap:.75rem; margin:.25rem 0; color:var(--light); font-size:.72rem; letter-spacing:.06em; }
+    .divider::before,.divider::after { content:''; flex:1; height:1px; background:rgba(0,0,0,.05); }
+    .footer { margin-top:2rem; text-align:center; font-size:.72rem; letter-spacing:.06em; color:var(--light); animation:fadeUp .7s .2s ease both; }
+    @keyframes fadeDown { from{opacity:0;transform:translateY(-14px);}to{opacity:1;transform:translateY(0);} }
+    @keyframes fadeUp   { from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:translateY(0);} }
+    @media(max-width:500px){.card{padding:2.25rem 1.5rem;}}
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <div class="brand">
+    <!-- Commercial building / roofing icon -->
+    <svg class="brand-icon" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="20" width="44" height="28" fill="none" stroke="#C9952A" stroke-width="2.2"/>
+      <polygon points="26,4 50,20 2,20" fill="rgba(201,149,42,0.15)" stroke="#C9952A" stroke-width="1.8"/>
+      <rect x="10" y="28" width="10" height="12" fill="rgba(201,149,42,0.12)" stroke="#C9952A" stroke-width="1.4"/>
+      <rect x="32" y="28" width="10" height="12" fill="rgba(201,149,42,0.12)" stroke="#C9952A" stroke-width="1.4"/>
+      <rect x="20" y="30" width="12" height="18" fill="rgba(201,149,42,0.1)" stroke="#C9952A" stroke-width="1.4"/>
+    </svg>
+    <span class="brand-name" id="brand-name"></span>
+    <span class="brand-sub"  id="brand-sub"></span>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h1>Send a <span>review request</span></h1>
+      <p>Fill in the customer details — the personalised link and WhatsApp message are generated instantly.</p>
+    </div>
+
+    <div class="form-group">
+      <label for="cust-name">Customer Name / Company</label>
+      <input type="text" id="cust-name" placeholder="e.g. Jane Smith or Acme Properties" autocomplete="off" />
+    </div>
+
+    <div class="form-group">
+      <label for="job-select">Job Type</label>
+      <div class="select-wrap">
+        <select id="job-select">
+          <option value="">— Select job —</option>
+        </select>
+      </div>
+      <div id="job-custom-wrap">
+        <input type="text" id="job-custom" placeholder="Describe the job…" autocomplete="off" />
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="cust-wa">
+        Customer WhatsApp / Cell
+        <span class="opt">(optional — needed to send directly)</span>
+      </label>
+      <input type="tel" id="cust-wa" placeholder="(713) 000-0000" autocomplete="off" />
+    </div>
+
+    <div class="link-preview" id="link-preview">
+      <div class="link-preview-label">Personalised link</div>
+      <div class="link-preview-url" id="link-url"></div>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-wa disabled" id="btn-wa" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Send via WhatsApp
+      </a>
+      <div class="divider">or</div>
+      <button class="btn btn-copy disabled" id="btn-copy">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+        Copy Link
+      </button>
+      <div class="copy-toast" id="copy-toast">✓ Copied to clipboard</div>
+      <a class="btn btn-email disabled" id="btn-email" href="#">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Send via Email
+      </a>
+    </div>
+  </div>
+
+  <div class="footer" id="footer-text"></div>
+</div>
+
+<script>
+/* ============================================================
+   ★  BUSINESS CONFIG — edit this block for each new client  ★
+   ============================================================ */
+const CONFIG = {
+  businessName:  'Houston Commercial Roofing and Coatings',
+  businessShort: 'Houston Commercial Roofing',
+  businessSub:   '& Coatings',
+  ownerName:     'the HCRC Team',   // ← UPDATE: replace with owner first name
+  phone:         '(832) 904-3575',
+  city:          'Houston',
+
+  // Job type dropdown options — edit/add/remove as needed
+  jobTypes: [
+    { value: 'TPO roofing installation',     label: 'TPO Roofing' },
+    { value: 'roof coating',                 label: 'Roof Coating' },
+    { value: 'emergency roof repair',        label: 'Emergency Repair' },
+    { value: 'commercial roof repair',       label: 'Roof Repair' },
+    { value: 'full roof replacement',        label: 'Full Replacement' },
+    { value: 'metal roofing',                label: 'Metal Roofing' },
+    { value: 'built-up roofing (BUR)',       label: 'Built-Up Roofing (BUR)' },
+    { value: 'modified bitumen roofing',     label: 'Modified Bitumen' },
+    { value: 'roof maintenance inspection',  label: 'Maintenance / Inspection' },
+    { value: 'industrial roofing',           label: 'Industrial Roofing' },
+    { value: 'other',                        label: 'Other…' },
+  ],
+};
+/* ============================================================ */
+
+
+/* ── Populate brand from config ── */
+document.title = `Send Review Link | ${CONFIG.businessName}`;
+document.getElementById('brand-name').textContent = CONFIG.businessShort;
+document.getElementById('brand-sub').textContent  = CONFIG.businessSub;
+document.getElementById('footer-text').textContent =
+  `${CONFIG.ownerName}'s internal tool — ${CONFIG.businessName}`;
+
+/* ── Populate job dropdown from config ── */
+const jobSelect = document.getElementById('job-select');
+CONFIG.jobTypes.forEach(j => {
+  const opt = document.createElement('option');
+  opt.value = j.value; opt.textContent = j.label;
+  jobSelect.appendChild(opt);
+});
+
+/* ── Helpers ── */
+const nameEl   = document.getElementById('cust-name');
+const jobCust  = document.getElementById('job-custom');
+const jobWrap  = document.getElementById('job-custom-wrap');
+const waEl     = document.getElementById('cust-wa');
+const preview  = document.getElementById('link-preview');
+const linkUrl  = document.getElementById('link-url');
+const btnWa    = document.getElementById('btn-wa');
+const btnCopy  = document.getElementById('btn-copy');
+const btnEmail = document.getElementById('btn-email');
+const toast    = document.getElementById('copy-toast');
+
+function getJob() {
+  return jobSelect.value === 'other' ? jobCust.value.trim() : jobSelect.value;
+}
+
+function formatPhone(raw) {
+  let n = raw.replace(/[\s\-\(\)]/g, '').replace(/[^0-9+]/g, '');
+  if (n.startsWith('+'))  n = n.slice(1);
+  if (n.startsWith('00')) n = n.slice(2);
+  // Auto-prefix 1 for US 10-digit numbers (no leading 0, not already international)
+  if (/^\d{10}$/.test(n)) n = '1' + n;
+  return n;
+}
+
+function buildLink() {
+  const name = nameEl.value.trim();
+  const job  = getJob();
+  if (!name && !job) return '';
+  const base = window.location.origin + '/review/';
+  const p = new URLSearchParams();
+  if (name) p.set('name', name);
+  if (job)  p.set('job', job);
+  return base + '?' + p.toString();
+}
+
+function buildWaMessage(name, job, link) {
+  const greeting = name ? `Hi ${name} 👋` : 'Hi there 👋';
+  const jobLine  = job  ? ` for your ${job}` : '';
+  return (
+    `${greeting}\n\n` +
+    `Thanks for choosing ${CONFIG.businessName}${jobLine}.\n\n` +
+    `We'd love to hear how we did — it only takes 10 seconds:\n${link}\n\n` +
+    `Many thanks,\n${CONFIG.ownerName}\n${CONFIG.businessName}\n📞 ${CONFIG.phone}`
+  );
+}
+
+function update() {
+  const link  = buildLink();
+  const name  = nameEl.value.trim();
+  const job   = getJob();
+  const phone = formatPhone(waEl.value);
+  const ready = !!link;
+
+  linkUrl.textContent = link;
+  preview.classList.toggle('visible', ready);
+
+  if (ready) {
+    const msg = buildWaMessage(name, job, link);
+    const waTarget = phone.length >= 7 ? phone : '';
+    btnWa.href = `https://wa.me/${waTarget}?text=${encodeURIComponent(msg)}`;
+    btnWa.classList.remove('disabled');
+
+    const subj = `How did we do, ${name || 'there'}? — ${CONFIG.businessName}`;
+    const body = msg.replace(/📞 /g, '');
+    btnEmail.href = `mailto:?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+    btnEmail.classList.remove('disabled');
+  } else {
+    btnWa.href = '#'; btnWa.classList.add('disabled');
+    btnEmail.href = '#'; btnEmail.classList.add('disabled');
+  }
+  btnCopy.classList.toggle('disabled', !ready);
+}
+
+jobSelect.addEventListener('change', () => {
+  jobWrap.classList.toggle('visible', jobSelect.value === 'other');
+  update();
+});
+nameEl.addEventListener('input', update);
+jobCust.addEventListener('input', update);
+waEl.addEventListener('input', update);
+
+btnCopy.addEventListener('click', () => {
+  const link = buildLink();
+  if (!link) return;
+  navigator.clipboard.writeText(link).then(() => {
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 2200);
+  });
+});
+[btnWa, btnEmail].forEach(btn => {
+  btn.addEventListener('click', e => { if (btn.classList.contains('disabled')) e.preventDefault(); });
+});
+</script>
+</body>
+</html>

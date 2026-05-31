@@ -45,7 +45,7 @@ const RESOURCES = [
 export default function ResourcesPage() {
   return (
     <>
-      <section className="bg-[#2c3e50] text-white py-10 px-4">
+      <section className="bg-[#0b1823] text-white py-10 px-4">
         <div className="max-w-6xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">Commercial Roofing Blog</h1>
           <p className="text-xl text-gray-300 max-w-2xl">
@@ -54,23 +54,23 @@ export default function ResourcesPage() {
         </div>
       </section>
 
-      <section className="py-10 px-4 bg-[#f8f9fa]">
+      <section className="py-10 px-4 bg-[#f5f3ee]">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-6">
           {RESOURCES.map((resource, i) => (
             <ScrollReveal key={resource.slug} delay={i * 0.1}>
               <Link href={`/resources/${resource.slug}`}>
-                <div className="bg-white rounded-xl p-6 border border-gray-100 hover:border-[#e8651b]/40 hover:shadow-md transition-all duration-200 h-full group">
+                <div className="bg-white rounded-xl p-6 border border-gray-100 hover:border-[#c9952a]/40 hover:shadow-md transition-all duration-200 h-full group">
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-bold text-[#e8651b] uppercase tracking-wider bg-[#e8651b]/10 px-2 py-0.5 rounded">
+                    <span className="text-xs font-bold text-[#c9952a] uppercase tracking-wider bg-[#c9952a]/10 px-2 py-0.5 rounded">
                       {resource.category}
                     </span>
                     <span className="text-xs text-gray-400">{resource.readTime}</span>
                   </div>
-                  <h2 className="font-bold text-[#2c3e50] text-lg mb-2 group-hover:text-[#e8651b] transition-colors leading-tight">
+                  <h2 className="font-bold text-[#0b1823] text-lg mb-2 group-hover:text-[#c9952a] transition-colors leading-tight">
                     {resource.title}
                   </h2>
                   <p className="text-gray-600 text-sm leading-relaxed mb-4">{resource.description}</p>
-                  <div className="flex items-center gap-1 text-[#e8651b] text-sm font-semibold">
+                  <div className="flex items-center gap-1 text-[#c9952a] text-sm font-semibold">
                     <BookOpen className="w-4 h-4" />
                     Read guide <ArrowRight className="w-3.5 h-3.5" />
                   </div>

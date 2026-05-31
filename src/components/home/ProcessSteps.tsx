@@ -24,7 +24,7 @@ export default function ProcessSteps() {
       <div className="max-w-6xl mx-auto">
         <ScrollReveal className="text-center mb-12">
           <div className="section-divider mx-auto mb-4" />
-          <h2 className="text-3xl md:text-4xl font-bold text-[#2c3e50] mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-[#0b1823] mb-4">
             What Happens After You Contact Us
           </h2>
           <p className="text-gray-600 max-w-xl mx-auto">
@@ -34,15 +34,15 @@ export default function ProcessSteps() {
 
         <div className="grid md:grid-cols-3 gap-8 relative">
           {/* Connecting line */}
-          <div className="hidden md:block absolute top-10 left-[16.66%] right-[16.66%] h-0.5 bg-gradient-to-r from-[#e8651b]/30 via-[#e8651b] to-[#e8651b]/30" />
+          <div className="hidden md:block absolute top-10 left-[16.66%] right-[16.66%] h-0.5 bg-gradient-to-r from-[#c9952a]/30 via-[#c9952a] to-[#c9952a]/30" />
 
           {STEPS.map((step, i) => (
             <ScrollReveal key={step.num} delay={i * 0.15}>
               <div className="text-center relative">
-                <div className="w-20 h-20 bg-[#2c3e50] text-white rounded-2xl flex items-center justify-center mx-auto mb-6 relative z-10 shadow-lg">
-                  <span className="text-2xl font-bold text-[#e8651b]">{step.num}</span>
+                <div className="w-20 h-20 bg-[#0b1823] text-white rounded-2xl flex items-center justify-center mx-auto mb-6 relative z-10 shadow-lg">
+                  <span className="text-2xl font-bold text-[#c9952a]">{step.num}</span>
                 </div>
-                <h3 className="font-bold text-[#2c3e50] text-lg mb-3">{step.title}</h3>
+                <h3 className="font-bold text-[#0b1823] text-lg mb-3">{step.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{step.desc}</p>
               </div>
             </ScrollReveal>

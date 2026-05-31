@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import Image from "next/image";
@@ -67,11 +67,11 @@ const FEATURED_SERVICES = [
 
 export default function ServicesGrid() {
   return (
-    <section className="py-12 px-4 bg-[#f8f9fa]">
+    <section className="py-12 px-4 bg-[#f5f3ee]">
       <div className="max-w-6xl mx-auto">
         <ScrollReveal className="text-center mb-12">
           <div className="section-divider mx-auto mb-4" />
-          <h2 className="text-3xl md:text-4xl font-bold text-[#2c3e50] mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-[#0b1823] mb-4">
             Commercial Roofing Services
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
@@ -111,7 +111,7 @@ export default function ServicesGrid() {
 
                     {/* Badge */}
                     {service.badge && (
-                      <span className="absolute top-3 right-3 bg-[#e8651b] text-white text-xs font-bold px-2 py-0.5 rounded-full z-10">
+                      <span className="absolute top-3 right-3 bg-[#c9952a] text-white text-xs font-bold px-2 py-0.5 rounded-full z-10">
                         {service.badge}
                       </span>
                     )}
@@ -119,7 +119,7 @@ export default function ServicesGrid() {
                     {/* Card content — pinned to bottom */}
                     <div className="absolute bottom-0 left-0 right-0 p-4 z-10">
                       {/* Icon */}
-                      <div className="w-9 h-9 bg-[#e8651b]/90 rounded-lg flex items-center justify-center mb-2">
+                      <div className="w-9 h-9 bg-[#c9952a]/90 rounded-lg flex items-center justify-center mb-2">
                         <Icon className="w-4 h-4 text-white" />
                       </div>
                       <h3 className="font-bold text-white text-sm mb-1 leading-snug">
@@ -129,7 +129,7 @@ export default function ServicesGrid() {
                       <p className="text-xs text-white/75 leading-relaxed line-clamp-2 max-h-0 overflow-hidden opacity-0 group-hover:max-h-20 group-hover:opacity-100 transition-all duration-300">
                         {service.desc}
                       </p>
-                      <div className="mt-2 text-[#e8651b] text-xs font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
+                      <div className="mt-2 text-[#c9952a] text-xs font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
                         Learn more <span>→</span>
                       </div>
                     </div>

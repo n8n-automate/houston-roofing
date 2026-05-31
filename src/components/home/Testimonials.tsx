@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { Star, Quote } from "lucide-react";
 import ScrollReveal from "@/components/shared/ScrollReveal";
@@ -89,7 +89,7 @@ function GoogleIcon() {
 
 export default function Testimonials() {
   return (
-    <section className="py-16 bg-[#f8f9fa] overflow-hidden">
+    <section className="py-16 bg-[#f5f3ee] overflow-hidden">
       <style>{`
         @keyframes scroll-left {
           0%   { transform: translateX(0); }
@@ -107,7 +107,7 @@ export default function Testimonials() {
       <div className="max-w-6xl mx-auto px-4 mb-10">
         <ScrollReveal>
           <div className="section-divider mb-4" />
-          <h2 className="text-3xl md:text-4xl font-bold text-[#2c3e50] mb-3">
+          <h2 className="text-3xl md:text-4xl font-bold text-[#0b1823] mb-3">
             What Our Clients Say
           </h2>
           <p className="text-gray-600 max-w-xl">
@@ -120,11 +120,11 @@ export default function Testimonials() {
       <div className="relative">
         {/* Left fade */}
         <div className="absolute left-0 top-0 bottom-0 w-24 z-10 pointer-events-none"
-          style={{ background: "linear-gradient(to right, #f8f9fa, transparent)" }}
+          style={{ background: "linear-gradient(to right, #f5f3ee, transparent)" }}
         />
         {/* Right fade */}
         <div className="absolute right-0 top-0 bottom-0 w-24 z-10 pointer-events-none"
-          style={{ background: "linear-gradient(to left, #f8f9fa, transparent)" }}
+          style={{ background: "linear-gradient(to left, #f5f3ee, transparent)" }}
         />
 
         {/* Cards */}
@@ -132,26 +132,31 @@ export default function Testimonials() {
           {TRACK.map((t, i) => (
             <div
               key={i}
-              className="w-80 flex-shrink-0 bg-white rounded-2xl p-6 flex flex-col shadow-md border border-gray-200 hover:border-[#e8651b]/40 hover:shadow-lg transition-all duration-200"
+              className="relative w-80 flex-shrink-0 bg-white rounded-2xl p-6 flex flex-col shadow-md border border-gray-200 hover:border-[#c9952a]/40 hover:shadow-lg transition-all duration-200"
             >
+              {/* Google icon top-right */}
+              <div className="absolute top-4 right-4">
+                <GoogleIcon />
+              </div>
+
               {/* Stars */}
               <div className="flex gap-0.5 mb-4">
                 {Array.from({ length: t.stars }).map((_, si) => (
-                  <Star key={si} className="w-4 h-4 fill-[#e8651b] text-[#e8651b]" />
+                  <Star key={si} className="w-4 h-4 fill-[#c9952a] text-[#c9952a]" />
                 ))}
               </div>
 
               {/* Quote icon + text */}
-              <Quote className="w-7 h-7 text-[#e8651b]/30 mb-2 flex-shrink-0" />
+              <Quote className="w-7 h-7 text-[#c9952a]/30 mb-2 flex-shrink-0" />
               <p className="text-gray-700 text-sm leading-relaxed italic flex-1">
                 &ldquo;{t.quote}&rdquo;
               </p>
 
               {/* Divider + author */}
               <div className="mt-5 pt-4 border-t border-gray-100">
-                <div className="font-bold text-[#2c3e50] text-sm">{t.name}</div>
+                <div className="font-bold text-[#0b1823] text-sm">{t.name}</div>
                 <div className="text-xs text-gray-400 mt-0.5">{t.location}</div>
-                <div className="inline-block mt-2 text-xs font-semibold text-[#e8651b] bg-[#e8651b]/10 px-2 py-0.5 rounded-full">
+                <div className="inline-block mt-2 text-xs font-semibold text-[#c9952a] bg-[#c9952a]/10 px-2 py-0.5 rounded-full">
                   {t.workType}
                 </div>
               </div>
@@ -166,7 +171,7 @@ export default function Testimonials() {
           href={GOOGLE_REVIEWS_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-3 bg-white text-[#2c3e50] font-semibold px-6 py-3 rounded-full shadow-md border border-gray-200 hover:shadow-lg hover:border-gray-300 hover:scale-[1.03] transition-all duration-200 group"
+          className="inline-flex items-center gap-3 bg-white text-[#0b1823] font-semibold px-6 py-3 rounded-full shadow-md border border-gray-200 hover:shadow-lg hover:border-gray-300 hover:scale-[1.03] transition-all duration-200 group"
         >
           <GoogleIcon />
           <span>See Our Google Reviews</span>
@@ -180,7 +185,7 @@ export default function Testimonials() {
       <div className="flex justify-center mt-6 px-4">
         <a
           href="/contact"
-          className="inline-flex items-center gap-2 bg-[#e8651b] text-white font-semibold px-8 py-3.5 rounded-lg shadow-md hover:bg-[#c55415] hover:shadow-lg hover:scale-[1.02] transition-all duration-200"
+          className="inline-flex items-center gap-2 bg-[#c9952a] text-white font-semibold px-8 py-3.5 rounded-lg shadow-md hover:bg-[#a87820] hover:shadow-lg hover:scale-[1.02] transition-all duration-200"
         >
           Get My Free Estimate
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

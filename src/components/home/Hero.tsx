@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
@@ -28,7 +28,7 @@ export default function Hero() {
       <video
         ref={videoRef}
         className="absolute inset-0 w-full h-full object-cover"
-        src="/hero-video.mp4"
+        src="/hero-home.mp4"
         autoPlay
         muted
         loop
@@ -44,16 +44,7 @@ export default function Hero() {
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(105deg, rgba(10,18,28,0.88) 0%, rgba(20,32,46,0.80) 45%, rgba(29,43,58,0.65) 100%)",
-        }}
-      />
-
-      {/* Subtle accent overlay */}
-      <div
-        className="absolute inset-0 opacity-10"
-        style={{
-          backgroundImage:
-            "radial-gradient(at 20% 60%, #e8651b 0px, transparent 45%), radial-gradient(at 80% 30%, #3d566e 0px, transparent 50%)",
+            "linear-gradient(105deg, rgba(0,0,0,0.82) 0%, rgba(0,0,0,0.62) 45%, rgba(0,0,0,0.38) 100%)",
         }}
       />
 
@@ -65,23 +56,23 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
           >
-            <div className="inline-flex items-center gap-2 bg-[#e8651b]/20 border border-[#e8651b]/40 text-[#e8651b] text-sm font-semibold px-4 py-1.5 rounded-full mb-4">
+            <div className="inline-flex items-center gap-2 bg-[#c9952a]/20 border border-[#c9952a]/40 text-[#c9952a] text-sm font-semibold px-4 py-1.5 rounded-full mb-4">
               <Shield className="w-4 h-4" />
               Manufacturer-Authorized · Storm-Ready Since 2004
             </div>
 
             <h1
               className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-4"
-              style={{ textShadow: "0 2px 12px rgba(0,0,0,0.6)" }}
+              style={{ textShadow: "0 2px 20px rgba(0,0,0,0.95), 0 1px 4px rgba(0,0,0,0.8)" }}
             >
               Houston&apos;s{" "}
-              <span className="text-[#e8651b]">Commercial Roofing</span>{" "}
+              <span className="text-[#c9952a]">Commercial Roofing</span>{" "}
               Specialists
             </h1>
 
             <p
-              className="text-lg text-gray-200 mb-3 leading-relaxed"
-              style={{ textShadow: "0 1px 6px rgba(0,0,0,0.5)" }}
+              className="text-lg text-white mb-3 leading-relaxed"
+              style={{ textShadow: "0 1px 10px rgba(0,0,0,0.9)" }}
             >
               Two Houston locations. Four manufacturer authorizations. 20+ years protecting
               Greater Houston&apos;s commercial properties.
@@ -90,8 +81,8 @@ export default function Hero() {
             {/* Trust points */}
             <div className="grid grid-cols-2 gap-2 mb-5">
               {TRUST_POINTS.map((point) => (
-                <div key={point} className="flex items-center gap-2 text-sm text-gray-300">
-                  <CheckCircle className="w-4 h-4 text-[#e8651b] flex-shrink-0" />
+                <div key={point} className="flex items-center gap-2 text-sm text-white" style={{ textShadow: "0 1px 8px rgba(0,0,0,0.9)" }}>
+                  <CheckCircle className="w-4 h-4 text-[#c9952a] flex-shrink-0" />
                   {point}
                 </div>
               ))}
@@ -101,14 +92,14 @@ export default function Hero() {
             <div className="flex flex-col sm:flex-row gap-3 mb-3">
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center gap-2 bg-[#e8651b] text-white font-bold px-7 py-3 rounded-lg text-base hover:bg-[#c55415] transition-all duration-200 hover:scale-[1.02] shadow-xl"
+                className="inline-flex items-center justify-center gap-2 bg-[#c9952a] text-white font-bold px-7 py-3 rounded-lg text-base hover:bg-[#a87820] transition-all duration-200 hover:scale-[1.02] shadow-xl"
               >
                 {CTA_PRIMARY}
                 <ArrowRight className="w-5 h-5" />
               </Link>
               <a
                 href={`tel:${BUSINESS.phones.emergency.raw}`}
-                className="inline-flex items-center justify-center gap-2 border-2 border-white text-white font-bold px-7 py-3 rounded-lg text-base hover:bg-white hover:text-[#2c3e50] transition-all duration-200"
+                className="inline-flex items-center justify-center gap-2 border-2 border-white text-white font-bold px-7 py-3 rounded-lg text-base hover:bg-white hover:text-[#0b1823] transition-all duration-200"
               >
                 <Phone className="w-5 h-5" />
                 <span>
@@ -120,7 +111,7 @@ export default function Hero() {
               </a>
             </div>
 
-            <p className="text-xs text-gray-500">{RISK_REVERSAL}</p>
+            <p className="text-xs text-gray-300" style={{ textShadow: "0 1px 6px rgba(0,0,0,0.9)" }}>{RISK_REVERSAL}</p>
           </motion.div>
 
           {/* Right: Contact card */}
@@ -130,44 +121,44 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             className="hidden lg:block"
           >
-            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6">
+            <div className="bg-black/70 backdrop-blur-md border border-white/20 rounded-2xl p-6">
               <h2 className="text-lg font-bold mb-4 text-white">Contact Us Now</h2>
 
               <div className="space-y-3 mb-5">
-                <div className="bg-white/10 rounded-xl p-3">
-                  <div className="text-xs text-[#e8651b] font-semibold uppercase tracking-wider mb-1">
+                <div className="bg-white/15 rounded-xl p-3">
+                  <div className="text-xs text-[#c9952a] font-bold uppercase tracking-wider mb-1">
                     Main Office
                   </div>
                   <a
                     href={`tel:${BUSINESS.phones.main.raw}`}
-                    className="text-xl font-bold text-white hover:text-[#e8651b] transition-colors"
+                    className="text-xl font-bold text-white hover:text-[#c9952a] transition-colors"
                   >
                     {BUSINESS.phones.main.number}
                   </a>
-                  <div className="text-xs text-gray-400 mt-1">{BUSINESS.hours.weekdays}</div>
+                  <div className="text-xs text-gray-300 mt-1">{BUSINESS.hours.weekdays}</div>
                 </div>
 
-                <div className="bg-[#e8651b]/20 border border-[#e8651b]/40 rounded-xl p-3">
-                  <div className="text-xs text-[#e8651b] font-semibold uppercase tracking-wider mb-1">
+                <div className="bg-[#c9952a]/30 border border-[#c9952a]/60 rounded-xl p-3">
+                  <div className="text-xs text-[#c9952a] font-bold uppercase tracking-wider mb-1">
                     Emergency / 24h Field Line
                   </div>
                   <a
                     href={`tel:${BUSINESS.phones.emergency.raw}`}
-                    className="text-xl font-bold text-white hover:text-[#e8651b] transition-colors"
+                    className="text-xl font-bold text-white hover:text-[#c9952a] transition-colors"
                   >
                     {BUSINESS.phones.emergency.number}
                   </a>
-                  <div className="text-sm text-[#e8651b] font-medium mt-1">Available 24 / 7</div>
+                  <div className="text-sm text-[#c9952a] font-bold mt-1">Available 24 / 7</div>
                 </div>
               </div>
 
-              <div className="border-t border-white/10 pt-3 space-y-2 text-sm text-gray-400">
+              <div className="border-t border-white/20 pt-3 space-y-2 text-sm text-gray-200">
                 <div className="flex items-center gap-2">
-                  <Shield className="w-4 h-4 text-[#e8651b]" />
+                  <Shield className="w-4 h-4 text-[#c9952a]" />
                   Licensed & Insured — Texas
                 </div>
                 <div className="flex items-center gap-2">
-                  <Shield className="w-4 h-4 text-[#e8651b]" />
+                  <Shield className="w-4 h-4 text-[#c9952a]" />
                   COI available upon request
                 </div>
               </div>

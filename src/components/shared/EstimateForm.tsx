@@ -74,7 +74,7 @@ export default function EstimateForm({ preselect, compact = false }: Props) {
   }
 
   const inputClass =
-    "w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2c3e50] focus:border-transparent text-gray-900 placeholder-gray-400 bg-white transition-all";
+    "w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0b1823] focus:border-transparent text-gray-900 placeholder-gray-400 bg-white transition-all";
   const errorClass = "text-red-500 text-sm mt-1";
   const labelClass = "block text-sm font-semibold text-gray-700 mb-1";
 
@@ -124,7 +124,7 @@ export default function EstimateForm({ preselect, compact = false }: Props) {
       <button
         type="submit"
         disabled={loading}
-        className="w-full bg-[#e8651b] text-white font-bold py-4 px-6 rounded-lg hover:bg-[#c55415] transition-all duration-200 hover:scale-[1.01] shadow-md disabled:opacity-70 flex items-center justify-center gap-2 text-lg"
+        className="w-full bg-[#c9952a] text-white font-bold py-4 px-6 rounded-lg hover:bg-[#a87820] transition-all duration-200 hover:scale-[1.01] shadow-md disabled:opacity-70 flex items-center justify-center gap-2 text-lg"
       >
         {loading ? (
           <>

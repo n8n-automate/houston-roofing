@@ -21,9 +21,9 @@ export default function FAQAccordion({ items }: { items: Item[] }) {
             className="w-full flex items-center justify-between px-6 py-4 text-left hover:bg-gray-50 transition-colors"
             aria-expanded={open === i}
           >
-            <span className="font-semibold text-[#2c3e50] pr-4">{item.question}</span>
+            <span className="font-semibold text-[#0b1823] pr-4">{item.question}</span>
             <ChevronDown
-              className={`w-5 h-5 text-[#e8651b] flex-shrink-0 transition-transform duration-200 ${open === i ? "rotate-180" : ""}`}
+              className={`w-5 h-5 text-[#c9952a] flex-shrink-0 transition-transform duration-200 ${open === i ? "rotate-180" : ""}`}
             />
           </button>
           <AnimatePresence initial={false}>

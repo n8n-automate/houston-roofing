@@ -79,7 +79,7 @@ export default async function ServicePage({ params }: Props) {
               <div className="prose prose-gray max-w-none">
                 {service.longDescription.split("\n\n").map((para, i) => (
                   para.startsWith("**") ? (
-                    <h3 key={i} className="text-xl font-bold text-[#2c3e50] mt-6 mb-3">
+                    <h3 key={i} className="text-xl font-bold text-[#0b1823] mt-6 mb-3">
                       {para.replace(/\*\*/g, "")}
                     </h3>
                   ) : (
@@ -91,7 +91,7 @@ export default async function ServicePage({ params }: Props) {
 
             {service.features.length > 0 && (
               <ScrollReveal delay={0.1} className="mt-10">
-                <h2 className="text-2xl font-bold text-[#2c3e50] mb-4">What&apos;s Included</h2>
+                <h2 className="text-2xl font-bold text-[#0b1823] mb-4">What&apos;s Included</h2>
                 <ul className="space-y-3">
                   {service.features.map((feat) => (
                     <li key={feat} className="flex items-start gap-3">
@@ -105,10 +105,10 @@ export default async function ServicePage({ params }: Props) {
 
             {service.benefits.length > 0 && (
               <ScrollReveal delay={0.15} className="mt-10">
-                <h2 className="text-2xl font-bold text-[#2c3e50] mb-4">Benefits for Your Property</h2>
+                <h2 className="text-2xl font-bold text-[#0b1823] mb-4">Benefits for Your Property</h2>
                 <div className="grid sm:grid-cols-2 gap-3">
                   {service.benefits.map((benefit) => (
-                    <div key={benefit} className="bg-[#f8f9fa] rounded-lg p-4 border border-gray-100">
+                    <div key={benefit} className="bg-[#f5f3ee] rounded-lg p-4 border border-gray-100">
                       <p className="text-sm text-gray-700">{benefit}</p>
                     </div>
                   ))}
@@ -118,7 +118,7 @@ export default async function ServicePage({ params }: Props) {
 
             {service.faq.length > 0 && (
               <ScrollReveal delay={0.2} className="mt-12">
-                <h2 className="text-2xl font-bold text-[#2c3e50] mb-6">Common Questions</h2>
+                <h2 className="text-2xl font-bold text-[#0b1823] mb-6">Common Questions</h2>
                 <FAQAccordion items={service.faq} />
               </ScrollReveal>
             )}
@@ -126,12 +126,12 @@ export default async function ServicePage({ params }: Props) {
 
           {/* Sidebar */}
           <div className="space-y-6">
-            <div className="bg-[#f8f9fa] rounded-2xl p-6 border border-gray-200 sticky top-24">
-              <h3 className="font-bold text-[#2c3e50] text-lg mb-4">Get a Free Estimate</h3>
+            <div className="bg-[#f5f3ee] rounded-2xl p-6 border border-gray-200 sticky top-24">
+              <h3 className="font-bold text-[#0b1823] text-lg mb-4">Get a Free Estimate</h3>
               <EstimateForm preselect={service.title} compact />
             </div>
 
-            <div className="bg-[#2c3e50] text-white rounded-2xl p-6">
+            <div className="bg-[#0b1823] text-white rounded-2xl p-6">
               <h3 className="font-bold mb-3">Other Services</h3>
               <ul className="space-y-2">
                 {SERVICES.filter((s) => s.slug !== service.slug).slice(0, 6).map((s) => (
@@ -140,7 +140,7 @@ export default async function ServicePage({ params }: Props) {
                       href={`/services/${s.slug}`}
                       className="flex items-center gap-2 text-sm text-gray-300 hover:text-white transition-colors"
                     >
-                      <ArrowRight className="w-3 h-3 text-[#e8651b]" />
+                      <ArrowRight className="w-3 h-3 text-[#c9952a]" />
                       {s.shortTitle}
                     </Link>
                   </li>

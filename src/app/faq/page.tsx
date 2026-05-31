@@ -18,7 +18,7 @@ export default function FAQPage() {
     <>
       <FAQSchema items={FAQ_ITEMS} />
 
-      <section className="bg-[#2c3e50] text-white py-10 px-4">
+      <section className="bg-[#0b1823] text-white py-10 px-4">
         <div className="max-w-4xl mx-auto">
           <nav className="text-sm text-gray-400 mb-4">
             <span>Home</span> <span className="mx-2">›</span> <span className="text-gray-200">FAQ</span>
@@ -30,11 +30,11 @@ export default function FAQPage() {
         </div>
       </section>
 
-      <section className="py-10 px-4 bg-[#f8f9fa]">
+      <section className="py-10 px-4 bg-[#f5f3ee]">
         <div className="max-w-4xl mx-auto space-y-12">
           {CATEGORIES.map((category) => (
             <div key={category}>
-              <h2 className="text-2xl font-bold text-[#2c3e50] mb-6 pb-3 border-b-2 border-[#e8651b]/30">
+              <h2 className="text-2xl font-bold text-[#0b1823] mb-6 pb-3 border-b-2 border-[#c9952a]/30">
                 {category}
               </h2>
               <FAQAccordion items={FAQ_ITEMS.filter((f) => f.category === category)} />

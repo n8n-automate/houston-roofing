@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function ServiceAreasPage() {
   return (
     <>
-      <section className="bg-[#2c3e50] text-white py-10 px-4">
+      <section className="bg-[#0b1823] text-white py-10 px-4">
         <div className="max-w-6xl mx-auto">
           <nav className="text-sm text-gray-400 mb-4">
             <span>Home</span> <span className="mx-2">›</span> <span className="text-gray-200">Service Areas</span>
@@ -30,21 +30,21 @@ export default function ServiceAreasPage() {
         </div>
       </section>
 
-      <section className="py-10 px-4 bg-[#f8f9fa]">
+      <section className="py-10 px-4 bg-[#f5f3ee]">
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
             {CITIES.map((city, i) => (
               <ScrollReveal key={city.slug} delay={i * 0.07}>
                 <Link href={`/service-areas/${city.slug}`}>
-                  <div className="bg-white rounded-xl p-5 border border-gray-100 hover:border-[#e8651b]/40 hover:shadow-md transition-all duration-200 group cursor-pointer">
+                  <div className="bg-white rounded-xl p-5 border border-gray-100 hover:border-[#c9952a]/40 hover:shadow-md transition-all duration-200 group cursor-pointer">
                     <div className="flex items-center gap-2 mb-2">
-                      <MapPin className="w-4 h-4 text-[#e8651b]" />
-                      <h2 className="font-bold text-[#2c3e50] group-hover:text-[#e8651b] transition-colors">
+                      <MapPin className="w-4 h-4 text-[#c9952a]" />
+                      <h2 className="font-bold text-[#0b1823] group-hover:text-[#c9952a] transition-colors">
                         {city.name}, TX
                       </h2>
                     </div>
                     <p className="text-sm text-gray-600 mb-3">{city.description}</p>
-                    <div className="flex items-center gap-1 text-[#e8651b] text-sm font-semibold">
+                    <div className="flex items-center gap-1 text-[#c9952a] text-sm font-semibold">
                       View page <ArrowRight className="w-3.5 h-3.5" />
                     </div>
                   </div>
@@ -55,14 +55,14 @@ export default function ServiceAreasPage() {
 
           {/* Full service area list */}
           <div className="bg-white rounded-2xl p-8 border border-gray-100">
-            <h2 className="text-2xl font-bold text-[#2c3e50] mb-4">All Service Areas</h2>
+            <h2 className="text-2xl font-bold text-[#0b1823] mb-4">All Service Areas</h2>
             <p className="text-gray-600 mb-6">
               We serve all of Greater Houston including the following communities:
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
               {BUSINESS.serviceAreas.map((area) => (
                 <div key={area} className="flex items-center gap-2 text-sm text-gray-700">
-                  <MapPin className="w-3.5 h-3.5 text-[#e8651b] flex-shrink-0" />
+                  <MapPin className="w-3.5 h-3.5 text-[#c9952a] flex-shrink-0" />
                   {area}
                 </div>
               ))}
